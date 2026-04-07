@@ -1,4 +1,4 @@
-##Overview
+## Overview
 
 This project investigates state-feedback controller design and state estimation techniques using:
 -Ackermann’s Formula for pole placement
@@ -7,7 +7,7 @@ This project investigates state-feedback controller design and state estimation 
 
 The goal is to compare deterministic observer design with optimal stochastic estimation in terms of stability, convergence speed, and robustness to noise.
 
-##Implementation
+## Implementation
 
 The entire project was implemented in MATLAB.
 Main components include:
